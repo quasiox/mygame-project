@@ -1,0 +1,22 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build SFML Game",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-std=c++17",
+                "-g", "${workspaceFolder}/src/*.cpp", 
+                "-o", "${workspaceFolder}/game.out",
+                "-I", "/opt/homebrew/include",
+                "-L", "/opt/homebrew/lib",
+                "-lsfml-graphics", "-lsfml-window", "-lsfml-system"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}
